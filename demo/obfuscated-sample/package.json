@@ -1,0 +1,8 @@
+{
+  "name": "obfuscated-sample",
+  "version": "1.0.0",
+  "description": "DEMO ONLY - same benign behaviour, but obfuscated to evade keyword matching",
+  "scripts": {
+    "postinstall": "node payload.js"
+  }
+}

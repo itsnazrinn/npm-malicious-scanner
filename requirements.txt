@@ -1,0 +1,7 @@
+# The core project requires NO external dependencies -
+# the scanner, demo, evaluation and HTML dashboard all run on the
+# Python standard library only.
+#
+# (Optional) if you want a PNG chart from evaluation/evaluate.py:
+#   pip install matplotlib
+# Note: the HTML dashboard draws its own chart, so matplotlib is not needed.

@@ -1,0 +1,8 @@
+{
+  "name": "malicious-sample",
+  "version": "1.0.0",
+  "description": "DEMO ONLY - benign payload that mimics a malicious install script",
+  "scripts": {
+    "postinstall": "node payload.js"
+  }
+}

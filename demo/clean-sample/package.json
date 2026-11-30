@@ -1,0 +1,9 @@
+{
+  "name": "clean-sample",
+  "version": "1.0.0",
+  "description": "DEMO ONLY - a legitimate package with a harmless postinstall",
+  "scripts": {
+    "postinstall": "node scripts/setup.js",
+    "test": "echo \"no tests\""
+  }
+}
